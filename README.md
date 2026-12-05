@@ -1,44 +1,54 @@
 # Hi, I'm Mohamed Osama 👋
 
-**Odoo Developer** (Odoo 17 / 18 / 19) building ERP solutions with Python, PostgreSQL and the Odoo framework, with a front-end background in React and Next.js.
+**Software Engineer** building production systems with **Python, PostgreSQL and JavaScript/TypeScript**: business platforms, integrations, AI agents and web apps. 2+ years shipping to real users, **ECPC finalist** (Egyptian Collegiate Programming Contest).
 
-- 🧩 Custom Odoo modules: accounting, inventory, sales, purchase, CRM, projects and website
-- ☁️ Built a SaaS subscription platform on Odoo that provisions customer databases automatically
-- 🔌 REST API integrations between Odoo and external e-commerce platforms
-- 🎓 Faculty of Computers & Artificial Intelligence, Benha University
-- 📫 Open to Odoo developer opportunities
+- 🏢 Sole developer and admin of a multi-company ERP platform (5 companies, Egypt & China, 55+ users, 20+ custom modules)
+- 🤖 Build AI agents on the **Claude API** (tool use, MCP): a WhatsApp sales agent, an access-aware internal assistant, AI change summaries
+- 🔌 Integrate payment gateways, shipping APIs, WhatsApp Business API and e-commerce marketplaces through REST APIs and webhooks
+- 🚀 Designed a Git-based staging-to-production release pipeline with backups, selective upgrades and health checks
+- 🌐 Front-end background in React, Next.js and TypeScript
+- 🎓 B.Sc. Computer Science & AI, Benha University (2025)
+- 📫 Open to Software Engineer / Backend / ERP roles, on-site, remote or relocation
 
 ## 🛠️ Tech stack
 
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![OWL](https://img.shields.io/badge/Odoo_OWL-714B67?style=flat)
-![XML](https://img.shields.io/badge/QWeb%20%2F%20XML-555?style=flat)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 
-## 💼 Odoo projects
+**Backend & data:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000?style=flat&logo=flask) ![REST](https://img.shields.io/badge/REST%20APIs-555?style=flat) ![Odoo](https://img.shields.io/badge/Odoo%2017--19-714B67?style=flat&logo=odoo&logoColor=white)
 
-| Project | Version | Highlights |
+**AI:** ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white) ![MCP](https://img.shields.io/badge/MCP%20%2F%20Tool%20use-555?style=flat)
+
+**Frontend:** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![OWL](https://img.shields.io/badge/OWL-714B67?style=flat)
+
+**DevOps:** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+## ⭐ Featured projects
+
+| Project | Stack | What it is |
 |---|---|---|
-| [Plan B SaaS](https://github.com/MhammedOsama/odoo-planb-saas) | 19 | Website subscriptions, tenant database provisioning, renewals, training courses |
-| [Gen Lab ERP](https://github.com/MhammedOsama/odoo-gen-lab) | 19 | Supply contracts, bank letters of guarantee, lot/expiry inventory, approval workflows |
-| [Business Sense](https://github.com/MhammedOsama/odoo-business-sense) | 19 | Agile backlogs, sprints, work-session timers, project KPIs |
-| [Blanko](https://github.com/MhammedOsama/odoo-blanko) | 19 | Dimension-based products, area pricing, sales product picker |
-| [American](https://github.com/MhammedOsama/odoo-american) | 19 | Stock reorder alert dashboard, accounting and purchase approvals |
-| [STM](https://github.com/MhammedOsama/odoo-stm) | 18 | Real-estate unit data, invoice template, customer statements |
-| [Aghzty API](https://github.com/MhammedOsama/odoo-aghzty-api) | 18 | Marketplace REST integration: orders, products, prices, stock |
-| [Real Estate Management](https://github.com/MhammedOsama/odoo17-real-estate-management) | 17 | Properties, owners, history, wizard, reports, security |
+| [realtime-collaborative-editor](https://github.com/MhammedOsama/realtime-collaborative-editor) | Next.js 15, TypeScript, WebSockets | Real-time collaborative document editor |
+| [odoo-planb-saas](https://github.com/MhammedOsama/odoo-planb-saas) | Python, PostgreSQL, Odoo 19 | SaaS platform: website subscriptions, automatic tenant database provisioning, renewals |
+| [odoo-aghzty-api](https://github.com/MhammedOsama/odoo-aghzty-api) | Python, REST APIs | Marketplace integration: order import, product, price and stock sync |
+| [odoo-gen-lab](https://github.com/MhammedOsama/odoo-gen-lab) | Python, PostgreSQL | Contracts, bank guarantees, lot/expiry inventory and approval workflows for healthcare procurement |
+| [odoo-business-sense](https://github.com/MhammedOsama/odoo-business-sense) | Python | Agile project control: backlogs, sprints, time tracking, KPIs |
+| [Shop-Mart](https://github.com/MhammedOsama/Shop-Mart) | TypeScript | E-commerce front end |
 
-## 🌐 Other projects
+<details>
+<summary>More ERP (Odoo) projects</summary>
 
-- [realtime-collaborative-editor](https://github.com/MhammedOsama/realtime-collaborative-editor): Next.js 15 + WebSockets collaborative editor
-- [Shop-Mart](https://github.com/MhammedOsama/Shop-Mart): TypeScript e-commerce front end
+- [odoo-stm](https://github.com/MhammedOsama/odoo-stm): real-estate invoicing and customer statements (Odoo 18)
+- [odoo-blanko](https://github.com/MhammedOsama/odoo-blanko): dimension-based products and area pricing (Odoo 19)
+- [odoo-american](https://github.com/MhammedOsama/odoo-american): stock reorder alert dashboard (Odoo 19)
+- [odoo17-real-estate-management](https://github.com/MhammedOsama/odoo17-real-estate-management): property management app (Odoo 17)
+</details>
+
+## 💼 Experience
+
+- **AT Tools**, Software Engineer / Odoo Developer (2026 to present)
+- **Plan B**, Odoo Developer (2026)
+- **Freelance**, ERP Developer (2024 to 2026)
+- **AfterQuery**, LLM Trainer: reviewed coding and reasoning datasets for LLM evaluation (2024 to 2025)
+- **Shipd**, Problem-Solving Engineer: designed algorithmic challenges with test cases (2024)
 
 ## 🔥 GitHub stats
 
